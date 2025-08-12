@@ -1,0 +1,26 @@
+body{
+    background-color: #fac44c;
+    color: black;
+    font-family: "Jersey 20", sans-serif;
+    display: flex;
+    margin: 5px;
+}
+button{
+    background-color: #fbe28e;
+    color: black;
+    font-family: "Jersey 20", sans-serif;
+}
+.passo {
+  display: none;
+}
+.passo.ativo {
+  display: block;
+}
+main {
+    text-align: center;
+    max-width: 90%;
+}
+img{
+  max-width: 90%;  
+}
+
